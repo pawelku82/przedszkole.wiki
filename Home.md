@@ -1,1 +1,1 @@
-Welcome to the przedszkole wiki!
+# Welcome to the przedszkole wiki!
