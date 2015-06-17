@@ -1,1 +1,1 @@
-# Diagram przypadków użycia
+Diagram przypadków użycia
