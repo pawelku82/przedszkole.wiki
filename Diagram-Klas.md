@@ -1,0 +1,1 @@
+![](http://projekttai.pl/docs/diagram_klas.jpg)
