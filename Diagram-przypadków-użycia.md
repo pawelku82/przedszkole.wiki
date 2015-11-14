@@ -1,4 +1,4 @@
-Diagram przypadków użycia dostępny jest [TUTAJ](https://drive.google.com/open?id=0B5UGEDe6xTmwbGVhSldLVUUyTlE&authuser=0).  
+Diagram przypadków użycia dostępny jest [TUTAJ]().  
 Opis aktorów:  
 * **Nauczyciel**:
     + posiada dostęp do wirtualnego dziennika, który umożliwia mu:
@@ -36,26 +36,9 @@ Opis aktorów:
     + ustala harmonogram pracy
     + przyjmuje dziecko do przedszkola
     + wypisuje dziecko z przedszkola
+    + Tworzy grupy
     + wszystkie czynności wymagają wcześniejszego zalogowania
-* **Intendent**
-    + Ustala posiłki dla każdego dziecka na dany miesiąc
-        - dziecko może jeść śniadanie, obiad lub podwieczorek
-        - możliwe są dowolne konfiguracje posiłków
-        - ustalenie posiłków wymaga naliczenia miesięcznych opłat
-    + Akceptuje listę posiłków dla dzieci w danym dniu
-        - lista jest generowana automatycznie po sprawdzeniu obecności przez nauczyciela
-            - Opcjonalnie intendent ma możliwość modyfikacji listy posiłków dla poszczególnych dzieci w danym dniu
-    + składa zamówienia (zakupy)
-        - mogą być zrealizowane za pomocą maila
-        - opcjonalnie może zażądać faktury
-    + wszystkie czynności są możliwe po wcześniejszym zalogowaniu
-* **Kuchnia**
-    + Odczytuje liczbę i rodzaj posiłków w danym dniu
-        - wymagana jest wcześniejsza akceptacja listy posiłków w danym dniu przez intendenta
-    + Dostęp do listy po wcześniejszym zalogowaniu
-* **Rodzic-kandydat**
-    + Zgłasza dziecko do przedszkola
-        - opcjonalnie rodzic może zażądać powiadomienia emailem bądź SMSem
+
 * **Rodzic**
     + Posiada dostęp do skrzynki z powiadomieniami
         - otrzymuje automatyczne powiadomienia:
@@ -63,9 +46,5 @@ Opis aktorów:
             * o obowiazku szkolnym – przekroczenie 2 tygodni nieobecności dla co najmniej 5-latka
     + Posiada wgląd do opisu dojrzałości szkolnej 5 latka
     + Możliwość edycji listy osoób uprawnionych do odbioru dziecka
-    + Ustalenie konfiguracji posiłków na dany miesiąc:
-        - śniadanie
-        - obiad
-        - podwieczorek
     + Posiada wgląd do listy obecności
     + wszystkie czynności są możliwe po wcześniejszym zalogowaniu
